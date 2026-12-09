@@ -17,8 +17,11 @@ boton.addEventListener("click",function(){
     nav.classList.toggle("abierto");
     difuminacion.classList.toggle("abierto")
 })
-
 difuminacion.addEventListener("click",function(){
+    nav.classList.remove("abierto");
+    difuminacion.classList.remove("abierto");
+})
+nav.addEventListener("click",function(){
     nav.classList.remove("abierto");
     difuminacion.classList.remove("abierto");
 })
