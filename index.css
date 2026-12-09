@@ -1,8 +1,71 @@
 body {
     margin: 0;
-    background-color: #AACFFD;
+    padding: 0;
+    background-color: #91dfcc;
 }
 header {
-    background-color: #338AFA;
-    display: flex;
+    background-color: #188167;
+    padding-right: 5%;
+    padding-left: 1%;
+    display: grid;
+    grid-template-columns: 0.5fr 1.5fr auto;
+    align-items: center;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+}
+ul {
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    color: black;
+}
+header nav {
+    justify-self: center;
+    padding-right: 15%;
+}
+header nav ul{
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 5rem;
+    font-size: larger;
+
+}
+header .logo img {
+    padding-left: 2.5rem;
+    height: 6rem;
+    width: auto;
+    display: block;
+}
+.contacto{
+    display: inline-block;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-bottom: 0.3rem;
+    padding-top: 0.3rem;
+    border-radius: 0.5rem;
+    border: 0.2rem solid #91dfcc;
+    background-color: #91dfcc;
+    transition: all 0.5s ease;
+    font-size: larger;
+}
+.contacto:hover{
+    transform: scale(1.1);
+    background-color: #D88C9A;
+    border: 0.2rem solid #D88C9A;
+    transition: all 0.5s ease;
+}
+.botonNavegacion{
+    display: inline-block;
+    padding-bottom: 0.15rem;
+    border-bottom: 0.18rem solid transparent;
+    transition: all 0.2s ease;
+}
+.botonNavegacion:hover{
+    transform: translateY(-2px);
+    color: #D88C9A;
+    border-bottom-color: #D88C9A;
 }
