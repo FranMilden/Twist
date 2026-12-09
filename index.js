@@ -9,3 +9,9 @@ window.addEventListener("scroll", function(){
     barraNav.style.transform=`translateY(-${escondido}px)`
     scroll=window.scrollY;
 })
+
+const boton=document.querySelector("header button");
+const nav=document.querySelector("header nav")
+boton.addEventListener("click",function(){
+    nav.classList.toggle("abierto");
+})
