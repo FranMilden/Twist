@@ -127,5 +127,18 @@ header .logo img {
         display: block;
         margin-top: auto;
     }
+    .difuminacion{
+        position: fixed;
+        inset: 0;
+        backdrop-filter: blur(10px);
+        z-index: 90;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.5s ease;
+    }
+    .difuminacion.abierto{
+        opacity: 1;
+        pointer-events: auto;
+    }
 }
 html{overflow-x: clip;}

@@ -12,6 +12,13 @@ window.addEventListener("scroll", function(){
 
 const boton=document.querySelector("header button");
 const nav=document.querySelector("header nav")
+let difuminacion=document.querySelector(".difuminacion");
 boton.addEventListener("click",function(){
     nav.classList.toggle("abierto");
+    difuminacion.classList.toggle("abierto")
+})
+
+difuminacion.addEventListener("click",function(){
+    nav.classList.remove("abierto");
+    difuminacion.classList.remove("abierto");
 })
