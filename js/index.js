@@ -10,6 +10,7 @@ const botSobNos=document.querySelector(`a[href="#sobreNosotros"]`);
 const botServicios=document.querySelector(`a[href="#servicios"]`);
 const botPregFrec=document.querySelector(`a[href="#pregFrec"]`);
 const logoBarraNav=document.querySelector(".logo img");
+const tituloOriginal=document.title;
 let scrollA=0;
 let scroll=0;
 let escondido=0;
@@ -73,4 +74,10 @@ botonLateral.addEventListener("click", function(){
     opcionesLateral.classList.toggle("abierto");
 })
 
-
+document.addEventListener("visibilitychange",function(){
+    if(document.hidden){
+        document.title="¡Te extrañammos! | Twist";
+    }else{
+        document.title=tituloOriginal;
+    }
+})
