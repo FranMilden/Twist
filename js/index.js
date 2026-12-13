@@ -74,10 +74,12 @@ botonLateral.addEventListener("click", function(){
     opcionesLateral.classList.toggle("abierto");
 })
 
+let hideTimer;
 document.addEventListener("visibilitychange",function(){
     if(document.hidden){
-        setTimeout(()=>document.title="¡Te extrañammos! | Twist",3000);
+        hideTimer=setTimeout(()=>document.title="¡Te extrañammos! | Twist",3000);
     }else{
+        clearTimeout(hideTimer);
         setTimeout(()=>document.title=tituloOriginal,1000);
     }
 })
