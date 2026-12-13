@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,39 +8,53 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/img/Logo_W_Verde.png">
     <script src="js/index.js" defer></script>
     <title>Agencia Twist</title>
 </head>
 <body>
-    <header>
-        <a href="#comienzo" class="logo"><img src="assets/img/Logo.png" alt="Twist Agencia Digital"></a>
-        <nav class="navegacion">
-            <ul>
-                <li><a href="#novedades" class="botonNavegacion">Novedades</a></li>
-                <li><a href="#servicios" class="botonNavegacion">Servicios</a></li>
-                <li><a href="#nosotros" class="botonNavegacion"s>Nosotros</a></li></li>
-            </ul>
-            <a href="https://wa.me/5491112345678" class="contacto contacto-lateral">Contacto</a>
-        </nav>
-        <a href="https://wa.me/5491112345678" class="contacto contacto-arriba">Contacto</a>
-        <button class="boton-menu">☰</button>
-    </header>
     <div class="difuminacion"></div>
     <main>
         <section id="comienzo">
-            <article>
-                <h1>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-                </h1>
-                <p>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
-                    Rem aliquid vero illo dicta? Repudiandae impedit, 
-                    adipisci ipsa atque accusamus odio blanditiis sint ipsam et suscipit nostrum explicabo incidunt aspernatur eligendi.
-                </p>
-                <img src="" alt="imagenx">
-            </article>
-            <a href="x">ver tienda</a><a href="#contactos">contacto</a>
+            <div class="contenedor">
+                <div id="sobreNosotros"></div>
+                <div class="escena">
+                    <img src="assets/img/Logo.png" alt="Twist Agencia Digital" class="img-logo">
+                    <article class="contenedor-hijo">
+                        <h1>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                        </h1>
+                        <p>
+                            Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+                            Rem aliquid vero illo dicta? Repudiandae impedit, 
+                            adipisci ipsa atque accusamus odio blanditiis sint ipsam et suscipit nostrum explicabo incidunt aspernatur eligendi.
+                        </p>
+                    </article>
+                </div>
+            </div>
         </section>
+    <header>
+        <a href="#comienzo" class="logo"><img src="assets/img/Logo_W_Verde.png" alt="Twist Agencia Digital"></a>
+        <nav class="navegacion">
+            <ul>
+                <li><a href="#sobreNosotros" class="botonNavegacion">SOBRE NOSOTROS</a></li>
+                <li><a href="#servicios" class="botonNavegacion">SERVICIOS</a></li>
+                <li><a href="#pregFrec" class="botonNavegacion">PREGUNTAS FRECUENTES</a></li>
+            </ul>
+            <a href="https://wa.me/5491112345678" class="contacto contacto-lateral">CONTACTANOS</a>
+        </nav>
+        <div class="contacto-arriba">
+            <button type="button" class="contacto">CONTACTANOS</button>
+            <div class="opciones">
+                <a href="wsp">CONTACTO</a>
+                <a href="#pagina">FORMULARIO</a>
+            </div>
+        </div>
+        <button class="boton-menu">☰</button>
+    </header>
         <span>novedades</span>
         <section id="novedades">
             <h1>
@@ -144,7 +158,7 @@
             </article>
         </section>
         <span>sobre nosotros</span>
-        <section id="nosotros">
+        <section id="pregFrec">
             <img src="c" alt="imagenx">
             <div>
                 <h2>somos empresa x</h2>

@@ -1,18 +1,54 @@
 const barraNav=document.querySelector("header");
+const logo=document.querySelector(".img-logo");
+const caja=document.querySelector(".contenedor-hijo");
+const secComienzo=document.querySelector("#comienzo");
+const secSobNos=document.querySelector("#sobreNosotros");
+const secServicios=document.querySelector("#servicios");
+const secPregFrec=document.querySelector("#pregFrec");
+const botones=document.querySelectorAll(".botonNavegacion");
+const botSobNos=document.querySelector(`a[href="#sobreNosotros"]`);
+const botServicios=document.querySelector(`a[href="#servicios"]`);
+const botPregFrec=document.querySelector(`a[href="#pregFrec"]`);
+const logoBarraNav=document.querySelector(".logo img");
+let scrollA=0;
 let scroll=0;
 let escondido=0;
 window.addEventListener("scroll", function(){    
-    const movimiento=window.scrollY-scroll;
-    escondido=escondido+movimiento;
-    escondido=Math.max(escondido,0);
-    escondido=Math.min(escondido,barraNav.offsetHeight);
-    barraNav.style.transform=`translateY(-${escondido}px)`
     scroll=window.scrollY;
+    scroll=scroll/window.innerHeight;
+    scroll=Math.min(scroll,1);
+    caja.style.opacity=scroll;
+    logo.style.opacity=1-scroll
+    logo.style.transform=`translate(-50%,calc(-50% + ${scroll*70}vh))`
+    caja.style.transform=`translate(-50%,calc(-50% + ${(1-scroll)*-35}vh))`
+
+    let elegido=null;
+    if(scroll>=0.5){
+        elegido=botSobNos;
+    }
+    if(secServicios.getBoundingClientRect().top<=window.innerHeight/2){
+        elegido=botServicios;
+    }
+    if(secPregFrec.getBoundingClientRect().top<=window.innerHeight/2){
+        elegido=botPregFrec;
+    }
+    botones.forEach(enlace => enlace.classList.remove("activo"));
+    if(elegido){
+        elegido.classList.add("activo");
+    }
+    if(elegido==null){
+        logoBarraNav.src="assets/img/Logo_W_Verde.png";
+    }else{
+        logoBarraNav.src="assets/img/Logo_W_Blanco.png";
+    }
 })
 
-const boton=document.querySelector("header button");
+const boton=document.querySelector(".boton-menu");
 const nav=document.querySelector("header nav")
-let difuminacion=document.querySelector(".difuminacion");
+const contactoBoton=document.querySelector(".contacto-arriba button");
+const opciones=document.querySelector(".opciones");
+const difuminacion=document.querySelector(".difuminacion");
+
 boton.addEventListener("click",function(){
     nav.classList.toggle("abierto");
     difuminacion.classList.toggle("abierto")
@@ -25,3 +61,9 @@ nav.addEventListener("click",function(){
     nav.classList.remove("abierto");
     difuminacion.classList.remove("abierto");
 })
+contactoBoton.addEventListener("click",function(){
+    opciones.classList.toggle("haciaAbajo",barraNav.getBoundingClientRect().top<=1);
+    opciones.classList.toggle("abierto");
+})
+
+

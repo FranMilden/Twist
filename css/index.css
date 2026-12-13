@@ -1,29 +1,35 @@
+html{
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
 body {
     margin: 0;
     padding: 0;
-    background-color: #a2e2d2;
+    background-color: #240046 ;
 }
 header {
-    background-color: #188167;
+    background-color: transparent ;
     padding-right: 5%;
     padding-left: 1%;
     display: grid;
     grid-template-columns: 0.5fr 1.5fr auto;
     align-items: center;
-    font-family: 'Outfit', sans-serif;
-    font-weight: 700;
-    letter-spacing: 0.1rem;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 350;
+    letter-spacing: 0.2rem;
     position: sticky;
+    bottom: 0;
     top: 0;
+    font-size: smaller;
     z-index: 100;
-    transition: transform 0.75s ease;
+    transition: transform 0.5s ease;
 }
 ul {
     list-style: none;
 }
 header a{
     text-decoration: none;
-    color: black;
+    color: #fffeec;
 }
 header nav {
     justify-self: center;
@@ -35,32 +41,70 @@ header nav ul{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 5rem;
-    font-size: larger;
-
 }
 header .logo img {
-    padding-left: 2.5rem;
-    height: 6rem;
+    height: 4rem;
     width: auto;
     display: block;
+    transition: all 0.5s ease;
 }
+header .logo img:hover{
+    transform: scale(1.2);
+}
+
 .contacto{
     display: inline-block;
     padding-left: 0.5rem;
     padding-right: 0.5rem;
-    padding-bottom: 0.3rem;
+    padding-bottom: 0.4rem;
     padding-top: 0.3rem;
     border-radius: 0.5rem;
-    border: 0.2rem solid #91dfcc;
-    background-color: #91dfcc;
+    border: 0.2rem solid #240046;
+    background-color: #240046;
     transition: all 0.5s ease;
-    font-size: larger;
+    font-family: 'Fredoka';
+    color: #fffeec;
+    letter-spacing: 0.2rem;
 }
 .contacto:hover{
     transform: scale(1.1);
-    background-color: #D88C9A;
-    border: 0.2rem solid #D88C9A;
+    background-color: transparent;
+    border: 0.2rem transparent;
+    box-shadow: 2px 2px 20px 4px #cfff04;
     transition: all 0.5s ease;
+}
+.contacto-arriba{
+    position: relative;
+}
+.opciones{
+    position: absolute;
+    display: none;
+    bottom: 100%;
+    
+}
+.opciones.abierto{
+    flex-direction: column;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.opciones a{
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-bottom: 0.4rem;
+    padding-top: 0.3rem;
+    border-radius: 0.5rem;
+    border: 0.2rem transparent;
+    transition: all 0.5s ease;
+}
+.opciones a:hover{
+    box-shadow: 2px 2px 20px 4px #cfff04;
+    transform: scale(1.1);
+}
+.opciones.haciaAbajo{
+    top: 100%;
+    bottom: auto;
+    margin-top: 1rem;
 }
 .botonNavegacion{
     display: inline-block;
@@ -70,8 +114,13 @@ header .logo img {
 }
 .botonNavegacion:hover{
     transform: translateY(-2px);
-    color: #D88C9A;
-    border-bottom-color: #D88C9A;
+    color: #cfff04;
+    border-bottom-color: #cfff04;
+}
+.botonNavegacion.activo{
+    transform: translateY(-2px);
+    color: #cfff04;
+    border-bottom-color: #cfff04;
 }
 .boton-menu{
     display: none;
@@ -89,17 +138,19 @@ header .logo img {
         padding-bottom: 0.3rem;
         padding-top: 0.3rem;
         border-radius: 0.5rem;
-        border: 0.2rem solid #91dfcc;
-        background-color: #91dfcc;
+        border: 0.2rem solid #240046;
+        background-color: #240046;
         transition: all 0.5s ease;
         font-size: larger;
         position: relative;
         z-index: 1;
+        color: #fffeec;
     }
     .boton-menu:active{
         transform: scale(1.1);
-        background-color: #D88C9A;
-        border: 0.2rem solid #D88C9A;
+        background-color: #240046;
+        border: 0.2rem solid #240046;
+        box-shadow: 2px 2px 20px 4px #cfff04;
         transition: all 0.1s ease;
     }
     header nav{
@@ -110,11 +161,12 @@ header .logo img {
         width: 60%;
         padding: 5rem 1.5rem;
         box-sizing: border-box;
-        background-color: #33695c;
+        background-color: #240046;
         transform: translateX(100%);
         transition: transform 0.5s ease;
         display:flex;
         flex-direction: column;
+        
     }
     header nav.abierto{
         transform: translateX(0);
@@ -141,4 +193,33 @@ header .logo img {
         pointer-events: auto;
     }
 }
-html{overflow-x: clip;}
+.img-logo{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 50%;
+}
+.contenedor{
+    position: relative;
+    height: 250vh;
+}
+.escena{
+    height: 100vh;
+    position: sticky;
+    top: 0;
+}
+.contenedor-hijo{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fffeec;
+    opacity: 0;
+    font-family: 'Fredoka', sans-serif;
+    letter-spacing: 0.2rem;
+}
+#sobreNosotros{
+    position: absolute;
+    top: 100vh;
+}
