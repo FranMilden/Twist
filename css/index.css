@@ -216,6 +216,7 @@ header .logo img:hover{
     transform: translate(-50%,-50%);
     color: #fffeec;
     opacity: 0;
+    font-size: larger;
     font-family: 'Fredoka', sans-serif;
     letter-spacing: 0.2rem;
 }
