@@ -20,8 +20,8 @@ window.addEventListener("scroll", function(){
     scroll=Math.min(scroll,1);
     caja.style.opacity=scroll;
     logo.style.opacity=1-scroll
-    logo.style.transform=`translate(-50%,calc(-50% + ${scroll*70}vh))`
-    caja.style.transform=`translate(-50%,calc(-50% + ${(1-scroll)*-35}vh))`
+    logo.style.transform=`translate(-50%,calc(-50% + ${-(scroll*10)}vh))`
+    caja.style.transform=`translate(-50%,calc(-50% + ${-(1-scroll)*-35}vh))`
 
     let elegido=null;
     if(scroll>=0.5){
