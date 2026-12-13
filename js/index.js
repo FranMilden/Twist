@@ -76,7 +76,7 @@ botonLateral.addEventListener("click", function(){
 
 document.addEventListener("visibilitychange",function(){
     if(document.hidden){
-        document.title="¡Te extrañammos! | Twist";
+        setTimeout(()=>document.title="¡Te extrañammos! | Twist",3000);
     }else{
         document.title=tituloOriginal;
     }
