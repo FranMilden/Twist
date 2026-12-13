@@ -46,7 +46,9 @@ window.addEventListener("scroll", function(){
 const boton=document.querySelector(".boton-menu");
 const nav=document.querySelector("header nav")
 const contactoBoton=document.querySelector(".contacto-arriba button");
-const opciones=document.querySelector(".opciones");
+const botonLateral=document.querySelector(".contacto-lateral button");
+const opcionesLateral=document.querySelector(".opciones-lateral");
+const opciones=document.querySelector(".contacto-arriba .opciones");
 const difuminacion=document.querySelector(".difuminacion");
 
 boton.addEventListener("click",function(){
@@ -57,13 +59,18 @@ difuminacion.addEventListener("click",function(){
     nav.classList.remove("abierto");
     difuminacion.classList.remove("abierto");
 })
-nav.addEventListener("click",function(){
-    nav.classList.remove("abierto");
-    difuminacion.classList.remove("abierto");
+nav.addEventListener("click",function(e){
+    if(e.target.closest("a")){
+        nav.classList.remove("abierto");
+        difuminacion.classList.remove("abierto");
+    }
 })
 contactoBoton.addEventListener("click",function(){
     opciones.classList.toggle("haciaAbajo",barraNav.getBoundingClientRect().top<=1);
     opciones.classList.toggle("abierto");
+})
+botonLateral.addEventListener("click", function(){
+    opcionesLateral.classList.toggle("abierto");
 })
 
 

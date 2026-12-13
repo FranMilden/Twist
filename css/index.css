@@ -178,6 +178,7 @@ header .logo img:hover{
     .contacto-lateral{
         display: block;
         margin-top: auto;
+        position: relative;
     }
     .difuminacion{
         position: fixed;
