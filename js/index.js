@@ -78,6 +78,6 @@ document.addEventListener("visibilitychange",function(){
     if(document.hidden){
         setTimeout(()=>document.title="¡Te extrañammos! | Twist",3000);
     }else{
-        document.title=tituloOriginal;
+        setTimeout(()=>document.title=tituloOriginal,1000);
     }
 })
