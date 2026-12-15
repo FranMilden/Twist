@@ -1,5 +1,6 @@
 const barraNav=document.querySelector("header");
 const logo=document.querySelector(".img-logo");
+const flecha=document.querySelector(".flecha")
 const caja=document.querySelector(".contenedor-hijo");
 const secComienzo=document.querySelector("#comienzo");
 const secSobNos=document.querySelector("#sobreNosotros");
@@ -20,7 +21,9 @@ window.addEventListener("scroll", function(){
     scroll=Math.min(scroll,1);
     caja.style.opacity=scroll;
     logo.style.opacity=1-scroll
+    flecha.style.opacity=0.5-scroll
     logo.style.transform=`translate(-50%,calc(-50% + ${-(scroll*10)}vh))`
+    flecha.style.transform=`translate(-45%,calc(-50% + ${-(scroll*10)}vh))`
     caja.style.transform=`translate(-50%,calc(-50% + ${-(1-scroll)*-35}vh))`
     
     let elegido=null;
