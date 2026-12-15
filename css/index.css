@@ -230,12 +230,17 @@ header .logo img:hover{
         top: 50%;
         right: 45%;
         transform: translate(-50%,-50%);
-        border: 0.1rem solid #cfff04;
+        border: 0.1rem transparent;
         padding-left: 0.3rem;
         padding-right: 0.3rem;
         padding-bottom: 0.1rem;
         border-radius: 100%;
         opacity: 0.5;
+        text-decoration: none;
+    }
+    .flecha:active{
+        color: #240046;
+        background-color: #cfff04;
     }
 }
 .img-logo{
