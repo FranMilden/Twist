@@ -26,6 +26,9 @@ header {
 }
 ul {
     list-style: none;
+    margin: 0;
+    padding: 0;
+    
 }
 header a{
     text-decoration: none;
@@ -150,6 +153,97 @@ header .logo img:hover{
     transform: translate(-50%,-50%);
     width: 55vw;
 }
+.contenedor{
+    position: relative;
+    height: 250vh;
+    
+}
+.escena{
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+}
+.decoracion{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #cfff04;
+    font-size: clamp(0.4rem,1vw + 0.1rem,0.7rem);
+    font-family: 'Fredoka', sans-serif;
+    font-style: italic;
+    gap: 1vw;
+    letter-spacing: 0.1rem;
+}
+.decoracion::before, .decoracion::after{
+    content:"";
+    width: 6rem;
+    height: 1px;
+    background-color: #cfff04;
+}
+#sobreNosotros{
+    position: absolute;
+    top: 100vh;
+}
+#servicios{
+    height: calc(100svh + var(--cantSer) * 75vh);
+}
+.escenario{
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    box-sizing: border-box;
+}
+.rueda{
+    display: grid;
+}
+.rueda li{
+    grid-area: 1/1;
+}
+.rueda li.inactivo{
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease,visibility 0.5s ease;
+}
+.rueda li.enPantalla{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease,visibility 0.5s ease;
+}
+#servicios h2{
+    font-family: 'Fredoka', sans-serif;
+    color: #fffeec;
+    letter-spacing: 0.3rem;
+}
+
+#servicios h3{
+    font-family: 'Fredoka', sans-serif;
+    color: #fffeec;
+    letter-spacing: 0.1rem;
+}
+#servicios p{
+    font-family: 'glacial-indifference';
+    color: #fffeec;
+    letter-spacing: 0.1rem;
+}
+.botServicios{
+    display: inline-block;
+    color: #240046;
+    font-family: 'Fredoka', sans-serif;
+    text-decoration: none;
+    padding: 0.5rem 0.3rem;
+    border-radius: 0.5rem;
+    border: 2px solid #cfff04;
+    background-color: #cfff04;
+    font-weight: 500;
+    letter-spacing: 0.1rem;
+    transition: all 0.5s ease;
+}
+.botServicios:hover{
+    transform: scale(1.1);
+    color: #cfff04;
+    background-color: #240046;
+}
 .contacto-lateral,.contenedor-img span{display: none;}
 @media (max-width: 768px){
     header{
@@ -256,26 +350,8 @@ header .logo img:hover{
         width: 90vw;
     }
 }
-
-.contenedor{
-    position: relative;
-    height: 250vh;
-    
-}
-.escena{
-    height: 100vh;
-    position: sticky;
-    top: 0;
-    overflow: hidden;
-}
-
 @font-face {
         font-family: "glacial-indifference";
         src: url("../assets/fonts/glacial-indifference.regular.otf")
         format("opentype");
-}
-
-#sobreNosotros{
-    position: absolute;
-    top: 100vh;
 }

@@ -11,11 +11,18 @@ const botSobNos=document.querySelector(`header a[href="#sobreNosotros"]`);
 const botServicios=document.querySelector(`a[href="#servicios"]`);
 const botPregFrec=document.querySelector(`a[href="#pregFrec"]`);
 const logoBarraNav=document.querySelector(".logo img");
+const escenario=document.querySelector(".escenario")
 const tituloOriginal=document.title;
+
+const cantSer=document.querySelectorAll(".rueda li").length;
+document.documentElement.style.setProperty('--cantSer',cantSer);
+
 let scrollA=0;
 let scroll=0;
 let escondido=0;
-window.addEventListener("scroll", function(){    
+
+window.addEventListener("scroll", function(){  
+    //Animacion Comienzo y Sobre Nosotros
     scroll=window.scrollY;
     scroll=scroll/window.innerHeight;
     scroll=Math.min(scroll,1);
@@ -26,6 +33,7 @@ window.addEventListener("scroll", function(){
     flecha.style.transform=`translate(-45%,calc(-50% + ${-(scroll*10)}vh))`
     caja.style.transform=`translate(-50%,calc(-50% + ${-(1-scroll)*-35}vh))`
     
+    //Cambio de color segun la sección
     let elegido=null;
     if(scroll>=0.5){
         elegido=botSobNos;
@@ -45,6 +53,14 @@ window.addEventListener("scroll", function(){
     }else{
         logoBarraNav.src="assets/img/Logo_W_Blanco.png";
     }
+
+    //Animacion rueda de sección Servicios
+    const cajaServ=secServicios.getBoundingClientRect();
+    const topSer=-cajaServ.top;
+    const recorrido=cajaServ.height-escenario.getBoundingClientRect().height;
+    let progresoR=topSer/recorrido;
+    progresoR=Math.min(1,Math.max(0,progresoR))
+    
 })
 
 const boton=document.querySelector(".boton-menu");
