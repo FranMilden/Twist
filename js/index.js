@@ -22,7 +22,7 @@ window.addEventListener("scroll", function(){
     logo.style.opacity=1-scroll
     logo.style.transform=`translate(-50%,calc(-50% + ${-(scroll*10)}vh))`
     caja.style.transform=`translate(-50%,calc(-50% + ${-(1-scroll)*-35}vh))`
-
+    
     let elegido=null;
     if(scroll>=0.5){
         elegido=botSobNos;

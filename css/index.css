@@ -20,7 +20,7 @@ header {
     position: sticky;
     bottom: 0;
     top: 0;
-    font-size: smaller;
+    font-size: medium;
     z-index: 100;
     transition: transform 0.5s ease;
 }
@@ -43,7 +43,7 @@ header nav ul{
     gap: 5rem;
 }
 header .logo img {
-    height: 4rem;
+    height: 5rem;
     width: auto;
     display: block;
     transition: all 0.5s ease;
@@ -125,6 +125,24 @@ header .logo img:hover{
 .boton-menu{
     display: none;
 }
+.contenedor-hijo{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fffeec;
+    opacity: 0;
+    font-size: x-large;
+    font-family: 'Fredoka', sans-serif;
+    letter-spacing: 0.1rem;
+    text-align: center;
+    width: 80vw;
+    margin: 0 auto;
+}
+.contenedor-hijo p{
+    font-family: 'glacial-indifference';
+    font-size: xx-large;
+}
 .contacto-lateral{display: none;}
 @media (max-width: 768px){
     header{
@@ -161,7 +179,7 @@ header .logo img:hover{
         width: 60%;
         padding: 5rem 1.5rem;
         box-sizing: border-box;
-        background-color: #240046;
+        background-color: #18002e;
         transform: translateX(100%);
         transition: transform 0.5s ease;
         display:flex;
@@ -193,6 +211,16 @@ header .logo img:hover{
         opacity: 1;
         pointer-events: auto;
     }
+    .contenedor-hijo{ 
+        display: flex;
+        flex-direction: column;
+    }
+    .contenedor-hijo p{  
+        font-size: medium;
+    }
+    .contenedor-hijo h1{
+        font-size: medium;
+    }
 }
 .img-logo{
     position: absolute;
@@ -204,23 +232,21 @@ header .logo img:hover{
 .contenedor{
     position: relative;
     height: 250vh;
+    
 }
 .escena{
     height: 100vh;
     position: sticky;
     top: 0;
+    overflow: hidden;
 }
-.contenedor-hijo{
-    position: absolute;
-    top: 35%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    color: #fffeec;
-    opacity: 0;
-    font-size: larger;
-    font-family: 'Fredoka', sans-serif;
-    letter-spacing: 0.2rem;
+
+@font-face {
+        font-family: "glacial-indifference";
+        src: url("../assets/fonts/glacial-indifference.regular.otf")
+        format("opentype");
 }
+
 #sobreNosotros{
     position: absolute;
     top: 100vh;
