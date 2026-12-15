@@ -237,10 +237,7 @@ header .logo img:hover{
         border-radius: 100%;
         opacity: 0.5;
         text-decoration: none;
-    }
-    .flecha:active{
-        color: #240046;
-        background-color: #cfff04;
+        transition: transform 1s ease;
     }
 }
 .img-logo{
