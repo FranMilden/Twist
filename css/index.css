@@ -237,7 +237,13 @@ header .logo img:hover{
         border-radius: 100%;
         opacity: 0.5;
         text-decoration: none;
-        transition: transform 1s ease;
+        transition: all 0.1s ease;
+    }
+    .flecha:active{
+        background-color: #240046;
+        border: 0.2rem solid #240046;
+        box-shadow: 2px 2px 20px 4px #cfff04;
+        transition: all 0.1s ease;
     }
 }
 .img-logo{

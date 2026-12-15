@@ -7,7 +7,7 @@ const secSobNos=document.querySelector("#sobreNosotros");
 const secServicios=document.querySelector("#servicios");
 const secPregFrec=document.querySelector("#pregFrec");
 const botones=document.querySelectorAll(".botonNavegacion");
-const botSobNos=document.querySelector(`a[href="#sobreNosotros"]`);
+const botSobNos=document.querySelector(`header a[href="#sobreNosotros"]`);
 const botServicios=document.querySelector(`a[href="#servicios"]`);
 const botPregFrec=document.querySelector(`a[href="#pregFrec"]`);
 const logoBarraNav=document.querySelector(".logo img");
