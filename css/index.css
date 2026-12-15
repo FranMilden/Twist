@@ -143,6 +143,13 @@ header .logo img:hover{
     font-family: 'glacial-indifference';
     font-size: xx-large;
 }
+.img-logo{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 55vw;
+}
 .contacto-lateral,.contenedor-img span{display: none;}
 @media (max-width: 768px){
     header{
@@ -245,14 +252,11 @@ header .logo img:hover{
         box-shadow: 2px 2px 20px 4px #cfff04;
         transition: all 0.1s ease;
     }
+    .img-logo{
+        width: 90vw;
+    }
 }
-.img-logo{
-    position: absolute;
-    top: 35%;
-    left: 50%;
-    transform: translate(-50%,-50%);
-    width: 50%;
-}
+
 .contenedor{
     position: relative;
     height: 250vh;
