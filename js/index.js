@@ -60,7 +60,12 @@ window.addEventListener("scroll", function(){
     const recorrido=cajaServ.height-escenario.getBoundingClientRect().height;
     let progresoR=topSer/recorrido;
     progresoR=Math.min(1,Math.max(0,progresoR))
+    progresoR=progresoR*cantSer;
+    let seccion=Math.floor(progresoR);
+    seccion=Math.min(6,seccion);
+
     
+    console.log(seccion);
 })
 
 const boton=document.querySelector(".boton-menu");
