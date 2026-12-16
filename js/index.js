@@ -14,12 +14,34 @@ const logoBarraNav=document.querySelector(".logo img");
 const escenario=document.querySelector(".escenario")
 const tituloOriginal=document.title;
 
-const cantSer=document.querySelectorAll(".rueda li").length;
-document.documentElement.style.setProperty('--cantSer',cantSer);
+const cantSer=document.querySelectorAll(".rueda li");
+const servicios=cantSer.length;
+document.documentElement.style.setProperty('--cantSer',servicios);
+let indAnt=-1;
 
 let scrollA=0;
 let scroll=0;
 let escondido=0;
+
+//Animacion rueda de sección Servicios
+function girarRueda(){
+    const cajaServ=secServicios.getBoundingClientRect();
+    const topSer=-cajaServ.top;
+    const recorrido=cajaServ.height-escenario.getBoundingClientRect().height;
+    let progresoR=topSer/recorrido;
+    progresoR=Math.min(1,Math.max(0,progresoR))
+    progresoR=progresoR*servicios;
+    let seccion=Math.floor(progresoR);
+    seccion=Math.min(servicios-1,seccion);
+    if(seccion!=indAnt){
+        if(indAnt!=-1){
+            cantSer[indAnt].classList.remove("enPantalla");
+        }
+        cantSer[seccion].classList.add("enPantalla")
+        indAnt=seccion;
+    }
+}
+
 
 window.addEventListener("scroll", function(){  
     //Animacion Comienzo y Sobre Nosotros
@@ -54,18 +76,7 @@ window.addEventListener("scroll", function(){
         logoBarraNav.src="assets/img/Logo_W_Blanco.png";
     }
 
-    //Animacion rueda de sección Servicios
-    const cajaServ=secServicios.getBoundingClientRect();
-    const topSer=-cajaServ.top;
-    const recorrido=cajaServ.height-escenario.getBoundingClientRect().height;
-    let progresoR=topSer/recorrido;
-    progresoR=Math.min(1,Math.max(0,progresoR))
-    progresoR=progresoR*cantSer;
-    let seccion=Math.floor(progresoR);
-    seccion=Math.min(6,seccion);
-
-    
-    console.log(seccion);
+    girarRueda();
 })
 
 const boton=document.querySelector(".boton-menu");
@@ -109,3 +120,5 @@ document.addEventListener("visibilitychange",function(){
         showTimer=setTimeout(()=>{document.title=tituloOriginal},1000);
     }
 })
+
+    
