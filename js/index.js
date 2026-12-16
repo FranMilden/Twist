@@ -19,6 +19,7 @@ const servicios=cantSer.length;
 document.documentElement.style.setProperty('--cantSer',servicios);
 let indAnt=-1;
 
+
 let scrollA=0;
 let scroll=0;
 let escondido=0;
@@ -33,11 +34,12 @@ function girarRueda(){
     progresoR=progresoR*servicios;
     let seccion=Math.floor(progresoR);
     seccion=Math.min(servicios-1,seccion);
+    
     if(seccion!=indAnt){
         if(indAnt!=-1){
             cantSer[indAnt].classList.remove("enPantalla");
         }
-        cantSer[seccion].classList.add("enPantalla")
+        cantSer[seccion].classList.add("enPantalla");
         indAnt=seccion;
     }
 }
@@ -79,6 +81,7 @@ window.addEventListener("scroll", function(){
     girarRueda();
 })
 
+girarRueda();
 const boton=document.querySelector(".boton-menu");
 const nav=document.querySelector("header nav")
 const contactoBoton=document.querySelector(".contacto-arriba button");
